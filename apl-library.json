@@ -1,20 +1,20 @@
 {
-  "name": "quickecharts",
-  "package": "QuickEcharts",
-  "version": "1.0.0",
-  "title": "مكتبة quickecharts — مكتبة QuickEcharts للغة APL للغة APL",
-  "description": "مكتبة QuickEcharts للغة APL. كلمات عربية للغة APL تلف حزمة QuickEcharts.",
-  "entry": "quickecharts_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "QuickEcharts"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "quickecharts"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-quickecharts"
+ "name": "quickecharts",
+ "package": "QuickEcharts",
+ "version": "1.0.0",
+ "title": "مكتبة quickecharts للغة APL",
+ "description": "مكتبة QuickEcharts للغة APL. كلمات عربية للغة APL تلف حزمة QuickEcharts.",
+ "entry": "quickecharts_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "QuickEcharts"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "quickecharts"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-quickecharts"
 }
