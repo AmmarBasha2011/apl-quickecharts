@@ -3,7 +3,7 @@
  "package": "QuickEcharts",
  "version": "1.0.0",
  "title": "مكتبة quickecharts للغة APL",
- "description": "مكتبة QuickEcharts للغة APL. كلمات عربية للغة APL تلف حزمة QuickEcharts.",
+ "description": "رسم مخططات ECharts بنداء واحد بأسماء عربية: البيانات والرسوم.",
  "entry": "quickecharts_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
